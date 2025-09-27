@@ -1,0 +1,15 @@
+.DS_Store
+.idea/
+node_modules
+npm-debug.log
+test-reports
+coverage_report
+yarn-error.log
+licenses.json
+functional-temp
+splunktional-temp
+
+# Splunk app build artifacts
+*.spl
+**/dist/
+**/stage/

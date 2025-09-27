@@ -1,0 +1,3 @@
+export { default } from './FunnelChart';
+export * from './types';
+export * from './FunnelChart';

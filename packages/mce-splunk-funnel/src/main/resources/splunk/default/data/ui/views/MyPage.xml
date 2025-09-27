@@ -1,0 +1,4 @@
+<?xml version="1.0"?>
+<view template="mce-splunk-funnel:/templates/MyPage.html" type="html">
+	<label>My Page</label>
+</view>

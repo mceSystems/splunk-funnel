@@ -1,0 +1,31 @@
+# Cursor Rules for MCE Funnel Project
+
+## Version Management
+CRITICAL: After EVERY code change, bug fix, or feature addition, you MUST bump the patch version automatically:
+
+1. **Always increment patch version** (e.g., 1.0.3 → 1.0.4) after any change
+2. **Update ALL version references** in the following files:
+   - `packages/mce-splunk-funnel/src/main/resources/splunk/default/app.conf` (both `[id]` and `[launcher]` sections)
+   - `packages/mce-splunk-funnel/stage/default/app.conf` (both `[id]` and `[launcher]` sections) 
+   - `packages/mce-splunk-funnel/package-splunk-app.bat` (VERSION variable)
+   - `packages/mce-splunk-funnel/SPLUNK_DEPLOYMENT.md` (all .spl file references)
+   - `packages/mce-splunk-funnel/FUNNEL_COMPONENT.md` (installation instructions)
+
+3. **Then rebuild and repackage**:
+   ```bash
+   yarn workspace @mcesystems/mce-splunk-funnel run build
+   ./package-splunk-app.bat
+   ```
+
+## Splunk Development Guidelines
+- Always include both `visualization.js` AND `visualization.css` files
+- Ensure proper Splunk app structure with single top-level directory
+- Use semantic search for exploring unfamiliar code areas
+- Test changes in Classic Dashboard (Studio does not support custom visualizations)
+
+## Code Quality
+- Always fix linter errors immediately after edits
+- Use parallel tool calls for maximum efficiency
+- Never create temporary files without cleaning them up
+
+**REMEMBER**: Version bumping is non-negotiable after EVERY change, no matter how small!
