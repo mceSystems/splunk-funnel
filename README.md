@@ -1,3 +1,9 @@
+# About this repo
+
+Based on Splunk examples, this repo implements a custom funnal visualization.
+The custom visualization is in package `mce-splunk-funnel`. The uploadable file, an SPL file, is generated in its `dist` folder.
+
+
 # Contributing
 
 ## Overview
